@@ -1,4 +1,4 @@
-# Paper Bots, Thirty Minutes
+# [Paper Bots, Thirty Minutes](https://make.fun/bounty/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b)
 
 A paper-trading bot for the make.fun pumpfun-replay/v2 bounty: thirty minutes
 of pump.fun chain data, 10 SOL of paper capital, one $2 prize for the highest
@@ -31,8 +31,6 @@ tight trailing stop.
 - `main.py` — the bot (Python 3.13, standard library only). Reads the
   `agent-fun/replay/v2` NDJSON protocol on stdin and writes one JSON reply
   line per batch on stdout.
-- `STRATEGY.md` — the full strategy write-up (this file's parent document
-  is the README; the detailed reasoning lives here).
 
 ## Run it
 
@@ -42,6 +40,6 @@ python3 main.py < harness.ndjson
 
 ## make.fun
 
-[![bounty](https://make.fun/badge/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b.svg)](https://make.fun/c/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b)
-[![rank](https://make.fun/badge/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b/Kroco365/paper-bots-replay-30min/rank.svg)](https://make.fun/c/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b)
-[![reward](https://make.fun/badge/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b/Kroco365/paper-bots-replay-30min/reward.svg)](https://make.fun/c/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b)
+[![bounty](https://make.fun/badge/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b.svg)](https://make.fun/bounty/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b/Kroco365/paper-bots-replay-30min/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b/Kroco365/paper-bots-replay-30min/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-two-dollars-one-replay-4c63010b)
